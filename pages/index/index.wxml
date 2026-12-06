@@ -1,0 +1,54 @@
+<!--index.wxml-->
+
+<view class="container">
+
+<!-- 第一个块 -->
+<view class="title_box">
+    <view class="text_box">
+        <text class="text1">一机在手，喂养无忧</text>
+        <text class="text2">予爱，予食，予陪伴</text>
+    </view>
+<image class="icon" src="/images/黄猫.png"/>
+</view>
+
+<!-- 第二个块 -->
+<view class="group_box">
+
+        <!-- 温度块 -->
+        <view class="function">
+        <image class="icon_group" src="/images/温度.png"/>
+            <view class="data_text">
+                <view class="data_title">环境温度</view>
+                <view class="data_value">{{Temp}}℃</view>
+            </view>
+        </view>
+
+        <!-- 湿度块 -->
+        <view class="function">
+        <image class="icon_group" src="/images/湿度.png"/>
+            <view class="data_text">
+                <view class="data_title">环境湿度</view>
+                <view class="data_value">{{Hum}}%</view>
+            </view>
+        </view>
+
+        <!-- 放粮块 -->
+        <view class="function">
+        <image class="icon_group" src="/images/猫碗.png"/>
+            <view class="data_text">
+                <view class="data_title">宠物喂食报警</view>
+                <switch class="toggle_switch" checked="{{Alarm}}" bindchange="onAlarmChange"/>
+            </view>
+        </view>
+
+        <!-- 放水块 -->
+        <view class="function">
+        <image class="icon_group" src="/images/喂水.png"/>
+            <view class="data_text">
+                <view class="data_title">宠物喂水灯光</view>
+                <switch class="toggle_switch" checked="{{Led}}" bindchange="onLedChange"/>
+            </view>
+        </view>
+</view>
+
+</view>

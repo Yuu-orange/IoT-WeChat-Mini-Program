@@ -1,0 +1,84 @@
+/**index.wxss**/
+.container
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.icon
+{
+    width: 140rpx;
+    height: 150rpx;
+}
+.title_box
+{
+    width: 600rpx;
+    height: 100rpx;
+    background-color: #f7c21296;
+    display: flex;
+    border-radius: 40rpx;
+    padding: 80rpx 20rpx;
+    margin: 80rpx;
+    align-items: center;
+    justify-content: space-between;
+}
+.text_box
+{
+    display: flex;
+    flex-direction: column;
+}
+.text1
+{
+    font-size: 43rpx;
+    font-weight: bold;
+    text-indent: 10rpx;
+}
+.text2
+{
+    text-indent: 10rpx;
+}
+.group_box
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.function
+{
+    width: 300rpx;
+    height: 300rpx;
+    background-color: #FFFFFF;
+    border-radius: 30rpx;
+    box-shadow: 0rpx 0rpx 30rpx rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20rpx;
+    margin-top: 60rpx;
+}
+.icon_group{
+    width: 120rpx;
+    height: 120rpx;
+    margin-top: 35rpx;
+    margin-bottom: 10rpx;
+}
+.data_text
+{
+    text-align: right;
+}
+.data_title
+{
+    font-size: 30rpx;
+    color: #7f7f7f;
+    font-weight: bold;
+}
+.data_value
+{
+    font-size: 45rpx;
+    color: #272727;
+    font-weight: bold;
+}
+switch
+{
+    margin-top: 15rpx;
+}

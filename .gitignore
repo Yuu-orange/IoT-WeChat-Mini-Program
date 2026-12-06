@@ -1,0 +1,11 @@
+# 本地私有配置（含真实密钥，不要提交）
+config/local.js
+
+# 含设备密钥、token 的文本
+云平台.txt
+
+# 微信开发者工具本地私有配置
+project.private.config.json
+
+# 临时/日志
+*.log
