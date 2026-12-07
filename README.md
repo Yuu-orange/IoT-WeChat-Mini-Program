@@ -1,1 +1,9 @@
-A simple IoT-WeChat-Mini-Program.
+基于微信小程序原生框架开发的智能宠物喂食器控制端。用户可通过小程序实时查看宠物环境温湿度，远程控制喂食/喂水。
+- 前端：微信小程序原生框架 (WXML/WXSS/JavaScript)
+- 通信：HTTP / WebSocket (连接硬件设备或云平台)
+- 数据：JSON 数据解析与实时渲染
+- 实时环境监测：温湿度数据展示
+- 远程控制：喂食、喂水指令下发
+- 设备状态管理
+- 复制 `config/config.example.js` 为 `config/local.js`，填入你的设备密钥或 API 地址。
+- 用微信开发者工具导入项目，编译运行。
